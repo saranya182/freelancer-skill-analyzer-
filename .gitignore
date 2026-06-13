@@ -1,0 +1,29 @@
+# Dependencies - all levels
+node_modules/
+**/node_modules/
+client/node_modules/
+server/node_modules/
+
+# Cache
+**/.cache/
+client/.cache/
+
+# Environment variables (contains secrets - DO NOT commit)
+.env
+
+# Build output
+dist/
+build/
+client/build/
+client/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files
+data/
